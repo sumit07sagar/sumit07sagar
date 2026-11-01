@@ -44,6 +44,7 @@
 - Built and integrated **Meta Conversions API (CAPI)**: a dedicated dataset and GTM container, browser + server events de-duplicated by `event_id`, hashed email/phone, and HubSpot lead-quality signals fed back to Meta.
 - Launched the **first Growth100X-run Meta campaign** on the new tracking stack, with dedicated funnels (Direct Booking, Tax Mitigation, Lumida Ledger).
 - Built an **AI voice agent integrated with HubSpot** so new leads get called automatically — no manual dialling.
+- Ran the **SEO programme** across the main Webflow site and three subdomains: Search Console baseline (**2,050 clicks · 34,200 impressions** in 3 months), found two noindexed articles holding **36% of impressions**, and delivered a phased all-sites task list and indexing triage.
 
 ### ✈️ [Metairfare.com](https://metairfare.com) — Canada ↔ India Flight Agency
 
@@ -76,6 +77,17 @@
 
 > **Results (3 months):** impressions **0 → 6,078** · **206 search terms on page one** (56 in the top 3) · Google + AI share of visits **13% → 40%** · **48%** of monthly enquiries from Google or ChatGPT.
 
+### 🥚 Keggs — Payment Reconciliation (Design)
+
+**Automation · Solution Design** · 📂 [Design doc](https://github.com/sumit07sagar/client-work-portfolio/tree/main/keggs)
+
+- Diagnosed why 2–3 people hand-reconcile **50–300 daily payments** against Tally: payer name ≠ ledger outlet name.
+- Designed a fix: account/UPI-fingerprint map that learns, virtual accounts at the source, AI only for the ambiguous remainder.
+
+### 🌿 Saumay Veda & 💹 Punji Baazar — Growth Blueprints
+
+**Strategy · Proposals** — June 2026 growth blueprints: monetising long healing journeys for a women's-health brand, and an HNI / NRI lead engine for a wealth-management firm. More write-ups: [client-work-portfolio](https://github.com/sumit07sagar/client-work-portfolio).
+
 ### 🚀 [Growth100X](https://growth100x.com) — My Own Consultancy
 
 **Web Development · SEO · Content**
@@ -103,6 +115,11 @@
 | **SEO Audit Engine** | Live SEO / AEO / GEO audit for any domain → client PDF + execution checklist. |
 | **Analytics Setup Engine** | GA4 + GTM + Search Console onboarding with tracking plan and Looker Studio dashboard. |
 | **Website Engine** | Mockup-first website production — HTML concepts, then WordPress or static build. |
+| **SEO Client SOP** | Gated onboarding + execution: classify site, audit, phased task list, worklogs, weekly reports. |
+| **Meme Engine** | Topic → finished meme image + caption. |
+| **VoiceType / MeetingNotetaker** | Free macOS dictation and local call-recording tools on Groq. |
+
+📂 All skills and tools are open source: **[growth100x-ai-skills](https://github.com/sumit07sagar/growth100x-ai-skills)** · sanitised client write-ups: **[client-work-portfolio](https://github.com/sumit07sagar/client-work-portfolio)**
 
 ---
 
